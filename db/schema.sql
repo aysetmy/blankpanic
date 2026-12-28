@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS prompts (
+  id BIGSERIAL PRIMARY KEY,
+  title TEXT NOT NULL,
+  description TEXT NOT NULL,
+  author TEXT NOT NULL,
+  category TEXT NOT NULL,
+  difficulty TEXT NOT NULL,
+  trend_month TEXT NOT NULL,
+  is_trend BOOLEAN NOT NULL DEFAULT FALSE,
+  colors JSONB NOT NULL,
+  likes INTEGER NOT NULL DEFAULT 0,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS artworks (
+  id BIGSERIAL PRIMARY KEY,
+  prompt_id BIGINT NOT NULL REFERENCES prompts(id) ON DELETE CASCADE,
+  artist_name TEXT NOT NULL,
+  medium TEXT NOT NULL,
+  image_url TEXT NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);

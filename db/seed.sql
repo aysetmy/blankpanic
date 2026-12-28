@@ -1,0 +1,8 @@
+INSERT INTO prompts (title, description, author, category, difficulty, trend_month, is_trend, colors, likes)
+VALUES
+  ('Rainy Night Ramen Stall', 'Steam rising from a tiny street counter while neon reflections ripple across wet asphalt.', 'Kenji Sato', 'Sci-Fi', 'Medium', 'December 2026', TRUE, '["#0B132B","#1C2541","#FF4D6D","#FFD166"]'::jsonb, 94),
+  ('Sleepy Greenhouse Cat', 'A curled tabby napping on warm terracotta pots surrounded by monstera leaves.', 'Mina Park', 'Slice of Life', 'Easy', 'December 2026', TRUE, '["#E9EDC9","#606C38","#D4A373"]'::jsonb, 81),
+  ('Retro Arcade Ghost', 'A mischievous CRT-lit phantom escaping a cabinet into a synthwave hallway.', 'Leo Vance', 'Game Art', 'Medium', 'November 2026', TRUE, '["#240046","#7B2CBF","#00F5D4","#FEE440","#F15BB5"]'::jsonb, 73),
+  ('Forgotten Lighthouse in Fog', 'A weathered stone tower barely visible through dense coastal mist.', 'Soren Lind', 'Atmosphere', 'Hard', 'November 2026', FALSE, '["#2F3E46","#84A98C","#CAD2C5"]'::jsonb, 62),
+  ('Desert Beetle Mech', 'An armored scarab walker kicking up copper dust across salt flats.', 'Tariq Mansour', 'Creature', 'Hard', 'January 2027', TRUE, '["#E07A5F","#F2CC8F","#3D405B","#81B29A"]'::jsonb, 67),
+  ('Grandma''s Attic Teacup', 'A chipped porcelain teacup resting on an old walnut trunk beside a lace doily, lit by a single dusty skylight beam.', 'Elinor Frost', 'Still Life', 'Easy', 'October 2026', TRUE, '["#582F0E","#EDE0D4"]'::jsonb, 53);

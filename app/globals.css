@@ -1,26 +1,37 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@keyframes bpMarqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  100% {
+    transform: translate3d(-50%, 0, 0);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer utilities {
+  .bp-marquee-track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+    animation: bpMarqueeScroll 18s linear infinite;
+  }
+
+  .bp-marquee-track:hover {
+    animation-play-state: paused;
+  }
+
+  .bp-paper-grain {
+    background-image: radial-gradient(rgba(20, 20, 20, 0.08) 1px, transparent 0);
+    background-size: 10px 10px;
+  }
+
+  .bp-hard-shadow {
+    box-shadow: 6px 6px 0 #141414;
+  }
+
+  .bp-hard-shadow-sm {
+    box-shadow: 3px 3px 0 #141414;
+  }
 }
